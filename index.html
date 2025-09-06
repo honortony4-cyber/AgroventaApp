@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Agroventa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icono.png">
+</head<link rel="manifest" href="manifest.json">>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js')
+  .then(() => console.log('Service Worker registrado'))
+  .catch(err => console.log('Error al registrar', err));
+}
+</script>
+<body>
+    <h1>Agroventa</h1>
+
+    <div class="producto">
+        <h3>Maíz</h3>
+        <img src="maiz.png" alt="Maíz" width="120">
+        <p>Precio: <span id="precio-maiz">90</span> Bs</p>
+        <button onclick="contactar('Maíz')">Contactar por WhatsApp</button>
+    </div>
+
+    <div class="producto">
+        <h3>Papa</h3>
+        <img src="papa.png" alt="Papa" width="120">
+        <p>Precio: <span id="precio-papa">45</span> Bs</p>
+        <button onclick="contactar('Papa')">Contactar por WhatsApp</button>
+    </div>
+
+    <div class="producto">
+        <h3>Trigo</h3>
+        <img src="trigo.png" alt="Trigo" width="120">
+        <p>Precio: <span id="precio-trigo">70</span> Bs</p>
+        <button onclick="contactar('Trigo')">Contactar por WhatsApp</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
